@@ -1,2 +1,2 @@
 # Modelos-3D
-Modelos 3D para apresentação de produto. 
+Alguns modelos 3D de produtos e algumas criações.
